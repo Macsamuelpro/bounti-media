@@ -1,0 +1,102 @@
+{
+ "c1": {
+  "floor": -99,
+  "pieces": [
+   [
+    2.57,
+    6.75,
+    "I've been checking out Bounty and if you're thinking about joining, here's what you should know."
+   ]
+  ]
+ },
+ "c2": {
+  "floor": -78.017037,
+  "pieces": [
+   [
+    0.5,
+    5.96,
+    "First, Bounty is not one of those platforms where you just sign up and automatically start earning."
+   ],
+   [
+    6.44,
+    7.65,
+    "It's a bounty marketplace."
+   ]
+  ]
+ },
+ "c3": {
+  "floor": -99,
+  "pieces": [
+   [
+    0.87,
+    3.34,
+    "Businesses and brands post specific tasks."
+   ],
+   [
+    3.67,
+    5.64,
+    "And hunters can browse those opportunities."
+   ],
+   [
+    5.95,
+    7.34,
+    "and choose what they want to complete."
+   ]
+  ]
+ },
+ "c4": {
+  "floor": -99,
+  "pieces": [
+   [
+    0.27,
+    0.72,
+    "Second."
+   ],
+   [
+    1.19,
+    3.82,
+    "Every bounty has its own requirements and reward."
+   ],
+   [
+    4.13,
+    7.15,
+    "So you should always read the instructions before participating."
+   ]
+  ]
+ },
+ "c5": {
+  "floor": -70.580344,
+  "pieces": [
+   [
+    0.19,
+    0.81,
+    "And third."
+   ],
+   [
+    1.18,
+    4.42,
+    "Completing a task doesn't necessarily mean instant approval."
+   ],
+   [
+    4.83,
+    7.88,
+    "Your submission has to go through the platform's verification process."
+   ]
+  ]
+ },
+ "c6": {
+  "floor": -59.929814,
+  "pieces": [
+   [
+    0.17,
+    2.5,
+    "So it's important to understand what you're signing up for."
+   ],
+   [
+    2.81,
+    7.74,
+    "That's Bounty in a Nut Show. If you're interested, head over to urnbounty.com and explore it yourself."
+   ]
+  ]
+ }
+}

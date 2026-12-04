@@ -1,0 +1,92 @@
+{
+ "c1": {
+  "floor": -57.421282,
+  "pieces": [
+   [
+    3.29,
+    6.69,
+    "It's actually funny how much time we spend on the internet."
+   ],
+   [
+    7.08,
+    7.48,
+    "[laughs]"
+   ],
+   [
+    7.84,
+    8.01,
+    "*laughs*"
+   ]
+  ]
+ },
+ "c2": {
+  "floor": -52.152388,
+  "pieces": [
+   [
+    0.38,
+    1.06,
+    "You wake up."
+   ],
+   [
+    1.63,
+    2.7,
+    "Check your phone."
+   ],
+   [
+    3.4,
+    5.52,
+    "You're eating, checking your phone."
+   ],
+   [
+    6.04,
+    7.27,
+    "You're supposed to be sleeping."
+   ]
+  ]
+ },
+ "c3": {
+  "floor": -52.899469,
+  "pieces": [
+   [
+    0.49,
+    1.33,
+    "And somehow..."
+   ],
+   [
+    2.15,
+    3.52,
+    "You're still checking your phone."
+   ],
+   [
+    4.62,
+    5.57,
+    "But most of the time..."
+   ],
+   [
+    5.84,
+    6.77,
+    "You're just scrolling."
+   ]
+  ]
+ },
+ "c4": {
+  "floor": -52.464469,
+  "pieces": [
+   [
+    1.54,
+    3.36,
+    "That's why bounty caught my attention."
+   ],
+   [
+    4.37,
+    5.39,
+    "Discover Tasks"
+   ],
+   [
+    5.63,
+    7.69,
+    "complete them and earn rewards."
+   ]
+  ]
+ }
+}

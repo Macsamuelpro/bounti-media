@@ -1,0 +1,82 @@
+{
+ "c1": {
+  "floor": -58.832975,
+  "pieces": [
+   [
+    0.56,
+    0.72,
+    "[BLANK_AUDIO]"
+   ],
+   [
+    1.29,
+    2.48,
+    "Can we talk about something?"
+   ],
+   [
+    3.41,
+    6.7,
+    "Businesses are spending money on advertising, but are they getting anything?"
+   ]
+  ]
+ },
+ "c2": {
+  "floor": -52.711654,
+  "pieces": [
+   [
+    0.59,
+    0.87,
+    "Like..."
+   ],
+   [
+    1.14,
+    2.21,
+    "Congratulations."
+   ],
+   [
+    2.84,
+    4.93,
+    "your advert reached 100,000 people."
+   ],
+   [
+    5.46,
+    7.36,
+    "but how many actually downloaded your app?"
+   ]
+  ]
+ },
+ "c3": {
+  "floor": -73.293593,
+  "pieces": [
+   [
+    0.38,
+    1.21,
+    "How many signed up?"
+   ],
+   [
+    1.79,
+    3.16,
+    "how many actually visited?"
+   ],
+   [
+    3.79,
+    7.31,
+    "because views and real actions are two different things."
+   ]
+  ]
+ },
+ "c4": {
+  "floor": -56.957353,
+  "pieces": [
+   [
+    1.44,
+    3.41,
+    "That's what I find interesting about bounty."
+   ],
+   [
+    4.2,
+    7.56,
+    "Businesses can pay for defined actions, not just exposure."
+   ]
+  ]
+ }
+}

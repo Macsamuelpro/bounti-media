@@ -1,0 +1,77 @@
+{
+ "c1": {
+  "floor": -59.547793,
+  "pieces": [
+   [
+    1.64,
+    3.12,
+    "Come withdraw from bounty with me."
+   ],
+   [
+    3.41,
+    7.27,
+    "Let me show you how the process works. So first I'm opening my bounty wallet."
+   ]
+  ]
+ },
+ "c2": {
+  "floor": -49.423078,
+  "pieces": [
+   [
+    0.14,
+    5.74,
+    "And this is the amount I currently have available to withdraw. I'm going to tap withdraw, select my available payout method."
+   ],
+   [
+    6.03,
+    7.82,
+    "Review the details and confirm my request."
+   ]
+  ]
+ },
+ "c3": {
+  "floor": -63.775161,
+  "pieces": [
+   [
+    2.23,
+    5.86,
+    "And now we can see the actual status of the withdrawal."
+   ]
+  ]
+ },
+ "c4": {
+  "floor": -47.634759,
+  "pieces": [
+   [
+    0.44,
+    4.71,
+    "One thing I like about showing this is that you get to see the withdrawal process."
+   ],
+   [
+    5.12,
+    7.6,
+    "not just people talking about completing tasks."
+   ]
+  ]
+ },
+ "c5": {
+  "floor": -63.622312,
+  "pieces": [
+   [
+    0.21,
+    1.9,
+    "Want to become a bounty hunter yourself?"
+   ],
+   [
+    2.42,
+    5.19,
+    "Head over to urnbounty.com, create your account."
+   ],
+   [
+    5.54,
+    7.69,
+    "and explore the available bounties."
+   ]
+  ]
+ }
+}

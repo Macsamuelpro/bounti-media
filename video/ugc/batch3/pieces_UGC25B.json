@@ -1,0 +1,112 @@
+{
+ "c1": {
+  "floor": -71.359,
+  "pieces": [
+   [
+    0.49,
+    0.59,
+    "[BLANK_AUDIO]"
+   ],
+   [
+    1.54,
+    2.41,
+    "Hey, you're broke, right?"
+   ],
+   [
+    3.37,
+    6.35,
+    "So why are you spending all day online giving away your time for free?"
+   ]
+  ]
+ },
+ "c2": {
+  "floor": -43.859573,
+  "pieces": [
+   [
+    0.18,
+    3.49,
+    "Think about it. You're constantly watching videos, liking posts, following accounts."
+   ],
+   [
+    3.77,
+    5.35,
+    "sharing content and interacting with brands."
+   ],
+   [
+    5.67,
+    7.81,
+    "You're giving these platforms your attention every single day."
+   ]
+  ]
+ },
+ "c3": {
+  "floor": -50.28861,
+  "pieces": [
+   [
+    0.2,
+    1.57,
+    "But here's something you probably didn't know."
+   ],
+   [
+    2.08,
+    6.13,
+    "There are businesses that actually need people to perform specific online activities."
+   ],
+   [
+    6.52,
+    7.63,
+    "And that's where bounty comes in."
+   ]
+  ]
+ },
+ "c4": {
+  "floor": -45.601117,
+  "pieces": [
+   [
+    0.14,
+    7.81,
+    "It's a platform where businesses post tasks, and you can join as a hunter, find opportunities, complete the required actions, and earn rewards when your submissions are approved."
+   ]
+  ]
+ },
+ "c5": {
+  "floor": -69.391844,
+  "pieces": [
+   [
+    0.99,
+    2.85,
+    "So instead of just scrolling endlessly."
+   ],
+   [
+    3.29,
+    7.03,
+    "Why not explore opportunities that actually reward participation?"
+   ]
+  ]
+ },
+ "c6": {
+  "floor": -55.814393,
+  "pieces": [
+   [
+    0.47,
+    1.01,
+    "Anyway..."
+   ],
+   [
+    1.33,
+    2.58,
+    "Don't just take my word for it."
+   ],
+   [
+    2.98,
+    4.59,
+    "go to urnbounty.com"
+   ],
+   [
+    4.85,
+    6.85,
+    "Sign up and see what bounties are available."
+   ]
+  ]
+ }
+}

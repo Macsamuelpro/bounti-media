@@ -7,18 +7,18 @@ The script each video follows is in `scripts/UGCnn.md`: Omni prompts with the sp
 
 Expected output: at least 12 finished videos (11 identified below + at least 1 from the unidentified zip).
 
-| Zip | Video(s) | Clips | Notes |
-|---|---|---|---|
-| UGC16_Myth-Busting_Jay.zip | UGC16 | 6 | Omni burned the word "celebrity" into clip 5; cover or crop it |
-| UGC17_GRWM_Maya.zip | UGC17 | 6 | |
-| UGC18_Mini-Documentary_Toby.zip | UGC18 | 5 | |
-| UGC19_Before-vs-After_Leo.zip | UGC19 | 7 | clips 6 and 7 are silent BEFORE/AFTER b-roll |
-| UGC20_Unfiltered-Review_Tasha.zip | UGC20 | 6 | |
-| UGC21_Opportunity-Breakdown_Hailey.zip | UGC21 | 6 | engagement-bounty platform note in the script applies |
-| UGC22_Social-Media-Economy_Jay.zip | UGC22 | 5 | |
-| UGC23+UGC24_Withdraw-and-Cash-Out_Daniel.zip | UGC23 and UGC24 (TWO videos) | 11 | see split below |
-| UGC25B_Youre-Broke_American.zip | UGC25B | 6 | |
-| UGC-UNIDENTIFIED_Kitchen-Woman_12-clips.zip | unknown, likely 2 to 3 videos | 12 | see below |
+| Zip | Video(s) | Clips | Notes | Status |
+|---|---|---|---|---|
+| UGC16_Myth-Busting_Jay.zip | UGC16 | 6 | Omni burned the word "celebrity" into clip 5; cover or crop it | EDITING |
+| UGC17_GRWM_Maya.zip | UGC17 | 6 | | EDITING |
+| UGC18_Mini-Documentary_Toby.zip | UGC18 | 5 | | EDITING |
+| UGC19_Before-vs-After_Leo.zip | UGC19 | 7 | clips 6 and 7 are silent BEFORE/AFTER b-roll | EDITING |
+| UGC20_Unfiltered-Review_Tasha.zip | UGC20 | 6 | | EDITING |
+| UGC21_Opportunity-Breakdown_Hailey.zip | UGC21 | 6 | engagement-bounty platform note in the script applies | EDITING |
+| UGC22_Social-Media-Economy_Jay.zip | UGC22 | 5 | | EDITING |
+| UGC23+UGC24_Withdraw-and-Cash-Out_Daniel.zip | UGC23 and UGC24 (TWO videos) | 11 | see split below | BLOCKED: needs a real wallet and withdrawal screen recording from a real account (no faked balance or status) |
+| UGC25B_Youre-Broke_American.zip | UGC25B | 6 | | EDITING |
+| UGC-UNIDENTIFIED_Kitchen-Woman_12-clips.zip | unknown, likely 2 to 3 videos | 12 | see below | EDITING (3 videos: UGCK1, UGCK2, UGCK3) |
 
 ## Split: UGC23+UGC24 (Daniel)
 - UGC23 Withdraw With Me (standing, loft): clips 1 to 5
@@ -34,6 +34,11 @@ Not matched to a script yet. Visual grouping suggests three sets of 4:
 - clips 5 to 8 sitting on a stool: 786810634, 809280251, 221364481, 74041144
 - clips 9 to 12 leaning on the counter: 615659166, 685379102, 999550777, 535705736
 Transcribe all 12 first, then decide how many videos they make and which script/style they follow. Ask Mac if unclear.
+
+**Identified 2026-12-04 by transcript: three videos, one per visual set.**
+- UGCK1 Found Something Interesting (clips 1-4, standing): "I think I've finally found something interesting on the internet... They're called bounties." Hunter. Style: chat bubbles + link card.
+- UGCK2 Always On Your Phone (clips 5-8, stool): "It's actually funny how much time we spend on the internet... That's why Bounti caught my attention." Hunter. Style: side-by-side duet.
+- UGCK3 Views vs Real Actions (clips 9-12, counter): "Your advert reached 100,000 people, but how many actually downloaded your app?... Businesses can pay for defined actions, not just exposure." Partner. Style: black-and-white problem, colour at the turn, partners end card.
 
 ## Rules that apply (from the scripts and Mac)
 - No earnings figures, no fake testimonials, no faked app screens; real Bounti screen recordings only.

@@ -1,0 +1,25 @@
+"""Batch 2026-12-04 styles: every video a different style and caption look; hooks from each script's editor reference."""
+HUNTER_END = ("Become a Bounti hunter.", "earnbounti.com"); PARTNER_END = ("Real people. Real actions.", "partners.earnbounti.com")
+ST = {
+ "UGC16": dict(style="myth", cap=("mrbeast", "pop"), hook=["NEED 10K", "FOLLOWERS?"], hook_t=(0.05, 2.5), strike_t=0.55),
+ "UGC17": dict(style="grwm", cap=("handwritten", "fade"), hook=["grwm + a little discovery"], hook_t=(0.0, 3.2)),
+ "UGC18": dict(style="doc", cap=("documentary", "fade"), hook=["WHO DOES THE", "INTERNET NEED?"], hook_t=(0.0, 2.7),
+               broll=[("A brand might", "full", [("watch", 0.6, 6.0)]), ("visit its website", "full", [("m_visit", 1.2, 8.2)]),
+                      ("try an app", "phone3d", [("missions_detail", 10.4, 13.0)]), ("sign up for", "phone3d", [("missions_detail", 12.0, 16.0)]),
+                      ("And there are millions", "desk", [("d_feed", 0.5, 7.8)]), ("but connecting", None, None),
+                      ("That's where Bounti", "logo", None, 1.3), ("Bounti creates", "phone3d", [("partner_create", 3.05, 13.4)]),
+                      ("and people can discover", "full", [("find_claim", 4.6, 9.0), ("find_claim", 12.9, 15.6)]), ("It's a different", None, None),
+                      ("And that's the idea", "desk", [("d_landing", 0.3, 10.0)])]),
+ "UGC19": dict(style="beforeafter", cap=("bebas_box", "pop"), hook=["BEFORE", "AFTER"], hook_t=(0.0, 2.3), before=("Before, it was", "Open my phone"), turn="But then I discovered"),
+ "UGC20": dict(style="loom", cap=("box_white", "slide_up"), hook=["BEFORE YOU JOIN,", "WATCH THIS."], hook_t=(0.1, 3.4),
+               points=[("First, Bounti", "1"), ("Second.", "2"), ("And third.", "3")]),
+ "UGC21": dict(style="cards", cap=("minimal_caps", "rise_per_word"), hook=[""], hook_t=(0.0, 0.0), cards=[("So there's more", "word:More ways")],
+               slide_hook=(["3 TYPES OF BOUNTIES", "TO EXPLORE."], 1.6, [("watch", 2.5), ("m_visit", 5.5), ("missions_detail", 12.0)])),
+ "UGC22": dict(style="cinema", cap=("elegant_serif", "fade"), hook=[""], hook_t=(0.0, 0.0),
+               freeze_hook=(["WHO BENEFITS FROM", "YOUR ATTENTION?"], 1.1, 2.6, [("missions_detail", 1.0), ("m_visit", 6.0), ("browse_feed", 2.8), ("watch", 1.5), ("browse_feed", 6.4)])),
+ "UGC25B": dict(style="split", cap=("red_bar", "pop"), hook=[""], hook_t=(0.0, 0.0), big_hook=(["HEY.", "YOU'RE BROKE,", "RIGHT?"], 1.3, 3.2), ay=0.35),
+ "UGCK1": dict(style="chat", cap=("box_black", "pop"), hook=["okay, I found something"], hook_t=(0.2, 2.8), bubbles=[("That's what caught", "link")]),
+ "UGCK2": dict(style="duet", cap=("rounded", "pop"), hook=["How many times did you", "check your phone today?"], hook_t=(0.1, 3.0)),
+ "UGCK3": dict(style="contrast", cap=("impact_clean", "stamp"), hook=["Views, or", "real actions?"], hook_t=(0.0, 2.0), end=PARTNER_END,
+               words=[("but how many actually", "Downloads?"), ("How many signed up", "Sign-ups?"), ("How many actually visited", "Visits?")], turn="That's what I find"),
+}

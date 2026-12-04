@@ -51,4 +51,8 @@ module.exports = {
   // publisher preview: the game, then the Bounti wall inside it
   pub_wall: { file: 'Bounti Partners', view: V, prep: async (p) => { await boot(p, 'pubsetup', 3000); await p.evaluate(() => [...document.querySelectorAll('button')].find(b => (b.innerText || '').includes('Preview the wall')).click()); await p.waitForTimeout(1500); },
     run: async (a) => { await a.wait(1200); await a.tapJs('Free'); await a.wait(2600); await a.scroll(300, 900, 472, 1300); await a.wait(2000); } },
+  // traffic bounty: Missions, scroll to the Opay promo-page visit bounty and open it
+  m_visit: { view: V, prep: (p) => boot(p, 'missions'), run: async (a) => { await a.wait(700); await a.reveal('promo page', 1600); await a.wait(600); await a.tapEl('promo page'); await a.wait(4200); } },
+  // engagement (non-follow, non-like): the Watch bounty in the feed, tap Watch and let the timer run
+  watch: { view: V, prep: async (p) => { await boot(p, 'feed'); await swipeTo(p, 'Watch'); }, run: async (a) => { await a.wait(800); await a.tapEl('Watch'); await a.wait(5200); } },
 };

@@ -1,0 +1,67 @@
+{
+ "c1": {
+  "floor": -99,
+  "pieces": [
+   [
+    2.75,
+    6.73,
+    "Okay, so I think I've finally found something interesting on the internet."
+   ]
+  ]
+ },
+ "c2": {
+  "floor": -61.652365,
+  "pieces": [
+   [
+    2.02,
+    3.63,
+    "You know how you're always on your phone."
+   ],
+   [
+    3.9,
+    5.82,
+    "scrolling, watching videos."
+   ],
+   [
+    6.43,
+    7.52,
+    "Checking different apps."
+   ]
+  ]
+ },
+ "c3": {
+  "floor": -51.271473,
+  "pieces": [
+   [
+    0.58,
+    5.72,
+    "Well, imagine actually getting rewarded for completing certain tasks for brands."
+   ],
+   [
+    6.25,
+    7.53,
+    "That's what caught my attention."
+   ]
+  ]
+ },
+ "c4": {
+  "floor": -53.402094,
+  "pieces": [
+   [
+    1.59,
+    2.62,
+    "They're called bounties."
+   ],
+   [
+    2.86,
+    3.9,
+    "You complete the task."
+   ],
+   [
+    4.27,
+    7.46,
+    "And there's a reward when your work is accepted and verified."
+   ]
+  ]
+ }
+}
