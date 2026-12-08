@@ -20,3 +20,11 @@
 2026-12-04 instagram images/batch1/ig-4x5/bounti-011-4x5.jpg
 2026-12-04 youtube videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4
 2026-12-04 youtube videos/ugc/Bounti-UGC1-You-Dont-Need-Followers.mp4
+2026-12-08 x images/batch1/bounti-003.jpg
+2026-12-08 x images/batch1/bounti-004.jpg
+2026-12-08 instagram images/batch1/ig-4x5/bounti-012-4x5.jpg
+2026-12-08 instagram images/batch1/ig-4x5/bounti-014-4x5.jpg
+2026-12-08 instagram images/batch1/ig-4x5/bounti-016-4x5.jpg
+2026-12-08 instagram images/batch1/ig-4x5/bounti-019-4x5.jpg
+2026-12-08 youtube videos/launch/Bounti-Launch-U1-The-Wall-9x16.mp4
+2026-12-08 youtube videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4
