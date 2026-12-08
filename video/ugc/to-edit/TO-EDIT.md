@@ -17,8 +17,8 @@ Expected output: at least 12 finished videos (11 identified below + at least 1 f
 | UGC21_Opportunity-Breakdown_Hailey.zip | UGC21 | 6 | engagement-bounty platform note in the script applies | EDITING |
 | UGC22_Social-Media-Economy_Jay.zip | UGC22 | 5 | | EDITING |
 | UGC23+UGC24_Withdraw-and-Cash-Out_Daniel.zip | UGC23 and UGC24 (TWO videos) | 11 | see split below | BLOCKED: needs a real wallet and withdrawal screen recording from a real account (no faked balance or status) |
-| UGC25B_Youre-Broke_American.zip | UGC25B | 6 | | EDITING |
-| UGC-UNIDENTIFIED_Kitchen-Woman_12-clips.zip | unknown, likely 2 to 3 videos | 12 | see below | UGCK1 DONE (video/ugc/batch3/final); UGCK2, UGCK3 EDITING |
+| UGC25B_Youre-Broke_American.zip | UGC25B | 6 | | DONE (video/ugc/batch3/final) |
+| UGC-UNIDENTIFIED_Kitchen-Woman_12-clips.zip | unknown, likely 2 to 3 videos | 12 | see below | DONE: UGCK1, UGCK2, UGCK3 (video/ugc/batch3/final) |
 
 ## Split: UGC23+UGC24 (Daniel)
 - UGC23 Withdraw With Me (standing, loft): clips 1 to 5
