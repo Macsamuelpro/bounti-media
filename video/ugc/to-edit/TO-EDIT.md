@@ -13,7 +13,7 @@ Expected output: at least 12 finished videos (11 identified below + at least 1 f
 | UGC17_GRWM_Maya.zip | UGC17 | 6 | | EDITING |
 | UGC18_Mini-Documentary_Toby.zip | UGC18 | 5 | | EDITING |
 | UGC19_Before-vs-After_Leo.zip | UGC19 | 7 | clips 6 and 7 are silent BEFORE/AFTER b-roll | EDITING |
-| UGC20_Unfiltered-Review_Tasha.zip | UGC20 | 6 | | EDITING |
+| UGC20_Unfiltered-Review_Tasha.zip | UGC20 | 6 | | DONE (video/ugc/batch3/final) |
 | UGC21_Opportunity-Breakdown_Hailey.zip | UGC21 | 6 | engagement-bounty platform note in the script applies | EDITING |
 | UGC22_Social-Media-Economy_Jay.zip | UGC22 | 5 | | EDITING |
 | UGC23+UGC24_Withdraw-and-Cash-Out_Daniel.zip | UGC23 and UGC24 (TWO videos) | 11 | see split below | BLOCKED: needs a real wallet and withdrawal screen recording from a real account (no faked balance or status) |
