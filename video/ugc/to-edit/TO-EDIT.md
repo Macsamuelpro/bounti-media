@@ -10,7 +10,7 @@ Expected output: at least 12 finished videos (11 identified below + at least 1 f
 | Zip | Video(s) | Clips | Notes | Status |
 |---|---|---|---|---|
 | UGC16_Myth-Busting_Jay.zip | UGC16 | 6 | Omni burned the word "celebrity" into clip 5; cover or crop it | EDITING |
-| UGC17_GRWM_Maya.zip | UGC17 | 6 | | EDITING |
+| UGC17_GRWM_Maya.zip | UGC17 | 6 | | DONE (video/ugc/batch3/final) |
 | UGC18_Mini-Documentary_Toby.zip | UGC18 | 5 | | EDITING |
 | UGC19_Before-vs-After_Leo.zip | UGC19 | 7 | clips 6 and 7 are silent BEFORE/AFTER b-roll | EDITING |
 | UGC20_Unfiltered-Review_Tasha.zip | UGC20 | 6 | | DONE (video/ugc/batch3/final) |
