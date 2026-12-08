@@ -6,7 +6,7 @@ def L(at, until, spec, coin=None, **k): return dict(kind="screen", at=at, until=
 LOGO = lambda at: dict(kind="logo", at=at)
 URL = lambda at, off=0.0: dict(kind="url", at=at, off=off)
 BROWSE = [("browse_feed", 0.5, 8.7)]
-REQS = [("missions_detail", 10.4, 16.0)]                     # featured mission sheet: how it works, reward, pending then withdrawable
+REQS = [("missions_detail", 11.64, 17.2)]                     # featured mission sheet: how it works, reward, pending then withdrawable
 STEPS = [("find_claim", 4.6, 7.6)]                           # like bounty: step-by-step instructions sheet
 VERIFY = [("find_claim", 7.4, 12.6)]                         # checking your settings, checking your like (no reward, no wallet change)
 CLAIM = [("find_claim", 4.6, 9.0), ("find_claim", 12.9, 15.6)]
@@ -46,7 +46,7 @@ P["UGC19"] = proj("Before vs After", [
   ("c3", 0, "But then I discovered Bounti."), ("c3", 1, "Now, alongside everything else I do online, I can explore different tasks that businesses and brands need people to complete."),
   ("c4", 0, "I can browse available bounties, check their requirements,"), ("c4", 1, "choose the ones that interest me and participate."), ("c4", 2, "It's a completely different way to look at opportunities online."),
   ("c5", 0, "Maybe your next scroll should take you somewhere more interesting."), ("c5", 1, "Discover Bounti at earnbounti.com.")],
-  [LOGO("But then I discovered"), L("I can browse", "It's a completely", [("browse_feed", 0.8, 4.6), ("missions_detail", 10.4, 14.8)]), URL("Discover Bounti")],
+  [LOGO("But then I discovered"), L("I can browse", "It's a completely", [("browse_feed", 0.8, 4.6), ("missions_detail", 11.64, 16.04)]), URL("Discover Bounti")],
   [("But then I discovered", "whoosh-fast-medium"), ("Discover Bounti", "notification-success-ding-ding")])
 P["UGC20"] = proj("Unfiltered Review", [
   ("c1", 0, "I've been checking out Bounti, and if you're thinking about joining, here's what you should know."),
@@ -64,7 +64,7 @@ P["UGC21"] = proj("Opportunity Breakdown", [
   ("c4", 0, "And third, you have lead-generation opportunities."), ("c4", 1, "These involve tasks like signing up for a service or submitting information requested by a business."),
   ("c5", 0, "And these are just examples of the different kinds of activities"), ("c5", 1, "businesses can create bounties around."),
   ("c6", 0, "So there's more than one way to participate."), ("c6", 1, "Head over to earnbounti.com and explore what's available.")],
-  [L("First, you have", "Second, you have", [("watch", 0.5, 7.0)]), L("Second, you have", "And third", [("m_visit", 0.6, 8.2)]), L("And third", "And these are", [("missions_detail", 10.4, 16.0)]), URL("Head over")],
+  [L("First, you have", "Second, you have", [("watch", 0.5, 7.0)]), L("Second, you have", "And third", [("m_visit", 0.6, 8.2)]), L("And third", "And these are", [("missions_detail", 11.64, 17.2)]), URL("Head over")],
   [("First, you have", "pop-small-in"), ("Second, you have", "pop-small-in"), ("And third", "pop-small-in"), ("Head over", "notification-success-ding-ding")])
 P["UGC22"] = proj("Social-Media Economy", [
   ("c1", 0, "Think about this for a second."), ("c1", 1, "Millions of people create value for social media platforms without getting paid directly for their participation."),
