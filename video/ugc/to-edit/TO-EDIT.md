@@ -45,3 +45,9 @@ Transcribe all 12 first, then decide how many videos they make and which script/
 - Captions never cover faces. Post captions must not mention money (TikTok rule).
 - Every post carries the AI-generated label and the ad label.
 - No file over 50 MB in this repo. When a video is done, move its zip out of to-edit/ (or mark it DONE in the table).
+
+## Paused 2026-12-09 (Mac's order of 9 Dec 00:07: all work pauses until the build lane's fixes are out)
+- UGC batch 3: complete, every row above DONE.
+- Pre-sign-up social videos: all five rendered and pushed to videos/presign/ (H-B, H-C, H-D, P-A, P-B). The amounts question is still open.
+- Not started: item 13, the paper and flip-book story videos. The first step is to try Blender headless, then send Mac one sample before making more.
+- Old prototype inserts (wallet 48.5, +15/+25/+60): still waiting on Mac to say re-record or keep.
