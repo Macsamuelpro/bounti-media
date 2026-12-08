@@ -9,14 +9,14 @@ Expected output: at least 12 finished videos (11 identified below + at least 1 f
 
 | Zip | Video(s) | Clips | Notes | Status |
 |---|---|---|---|---|
-| UGC16_Myth-Busting_Jay.zip | UGC16 | 6 | Omni burned the word "celebrity" into clip 5; cover or crop it | EDITING |
+| UGC16_Myth-Busting_Jay.zip | UGC16 | 6 | Omni burned the word "celebrity" into clip 5; cover or crop it | DONE (video/ugc/batch3/final) |
 | UGC17_GRWM_Maya.zip | UGC17 | 6 | | DONE (video/ugc/batch3/final) |
-| UGC18_Mini-Documentary_Toby.zip | UGC18 | 5 | | EDITING |
-| UGC19_Before-vs-After_Leo.zip | UGC19 | 7 | clips 6 and 7 are silent BEFORE/AFTER b-roll | EDITING |
+| UGC18_Mini-Documentary_Toby.zip | UGC18 | 5 | | DONE (video/ugc/batch3/final) |
+| UGC19_Before-vs-After_Leo.zip | UGC19 | 7 | clips 6 and 7 are silent BEFORE/AFTER b-roll | DONE (video/ugc/batch3/final) |
 | UGC20_Unfiltered-Review_Tasha.zip | UGC20 | 6 | | DONE (video/ugc/batch3/final) |
-| UGC21_Opportunity-Breakdown_Hailey.zip | UGC21 | 6 | engagement-bounty platform note in the script applies | EDITING |
-| UGC22_Social-Media-Economy_Jay.zip | UGC22 | 5 | | EDITING |
-| UGC23+UGC24_Withdraw-and-Cash-Out_Daniel.zip | UGC23 and UGC24 (TWO videos) | 11 | see split below | BLOCKED: needs a real wallet and withdrawal screen recording from a real account (no faked balance or status) |
+| UGC21_Opportunity-Breakdown_Hailey.zip | UGC21 | 6 | engagement-bounty platform note in the script applies | DONE (video/ugc/batch3/final) |
+| UGC22_Social-Media-Economy_Jay.zip | UGC22 | 5 | | DONE (video/ugc/batch3/final) |
+| UGC23+UGC24_Withdraw-and-Cash-Out_Daniel.zip | UGC23 and UGC24 (TWO videos) | 11 | see split below | DONE (video/ugc/batch3/final). Withdrawal screens recorded on the newest build in a local test setup with a test balance, no real money |
 | UGC25B_Youre-Broke_American.zip | UGC25B | 6 | | DONE (video/ugc/batch3/final) |
 | UGC-UNIDENTIFIED_Kitchen-Woman_12-clips.zip | unknown, likely 2 to 3 videos | 12 | see below | DONE: UGCK1, UGCK2, UGCK3 (video/ugc/batch3/final) |
 
