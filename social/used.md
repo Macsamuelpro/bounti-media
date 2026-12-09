@@ -45,3 +45,10 @@
 2026-12-09 x images/batch1/bounti-095.png
 2026-12-09 instagram videos/ig-reels/bounti-169-reel.mp4
 2026-12-09 x images/batch1/bounti-169.png
+2026-12-09 instagram videos/presign/Bounti-Presign-H-B-Big-Type.mp4
+2026-12-09 instagram videos/presign/Bounti-Presign-P-B-Big-Type.mp4
+2026-12-09 instagram videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4
+2026-12-09 x videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4
+2026-12-09 x videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4
+2026-12-09 x videos/presign/Bounti-Presign-H-B-Big-Type.mp4
+2026-12-09 x videos/ads/Bounti-Partners-Ad-v2-1080p.mp4
