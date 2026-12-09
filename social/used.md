@@ -56,3 +56,5 @@
 2026-12-09 instagram videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4
 2026-12-09 x videos/presign/Bounti-Presign-P-B-Big-Type.mp4
 2026-12-09 x videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4
+2026-12-09 x videos/launch/bounti-founder-partners.mp4
+2026-12-09 instagram videos/launch/bounti-founder-hunters.mp4
