@@ -39,3 +39,9 @@
 2026-12-09 instagram videos/ig-reels/bounti-093-reel.mp4
 2026-12-09 instagram videos/ig-reels/bounti-095-reel.mp4
 2026-12-09 youtube videos/launch/Bounti-Launch-P2-Pay-For-Results-9x16.mp4
+2026-12-09 x images/batch1/bounti-087.png
+2026-12-09 instagram videos/ig-reels/bounti-030-reel.mp4
+2026-12-09 youtube videos/ugc/Bounti-UGC2-The-Curiosity-Gap.mp4
+2026-12-09 x images/batch1/bounti-095.png
+2026-12-09 instagram videos/ig-reels/bounti-169-reel.mp4
+2026-12-09 x images/batch1/bounti-169.png
