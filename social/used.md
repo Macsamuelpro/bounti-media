@@ -58,3 +58,10 @@
 2026-12-09 x videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4
 2026-12-09 x videos/launch/bounti-founder-partners.mp4
 2026-12-09 instagram videos/launch/bounti-founder-hunters.mp4
+2026-12-09 x videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 (sched 22:01 WAT)
+2026-12-09 x videos/launch/bounti-founder-hunters.mp4 (sched 22:43 WAT)
+2026-12-09 x videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 23:25 WAT)
+2026-12-09 instagram videos/launch/bounti-founder-partners.mp4 (sched 22:01 WAT)
+2026-12-09 instagram videos/ads/Bounti-Hotspot-Skit-1080p.mp4 (sched 22:43 WAT)
+2026-12-09 instagram videos/ads/Bounti-Partners-Ad-v2-1080p.mp4 (sched 23:25 WAT)
+2026-12-11 youtube videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 10:03 WAT)
