@@ -28,3 +28,7 @@
 2026-12-08 instagram images/batch1/ig-4x5/bounti-019-4x5.jpg
 2026-12-08 youtube videos/launch/Bounti-Launch-U1-The-Wall-9x16.mp4
 2026-12-08 youtube videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4
+2026-12-09 x images/batch1/bounti-162.png
+2026-12-09 x images/batch1/bounti-106.png
+2026-12-09 instagram videos/ig-reels/bounti-076-reel.mp4
+2026-12-09 instagram videos/ig-reels/bounti-023-reel.mp4
