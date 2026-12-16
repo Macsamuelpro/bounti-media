@@ -80,3 +80,7 @@
 2026-12-16 x videos/launch/bounti-founder-hunters.mp4 (sched 10:17 WAT)
 2026-12-17 youtube videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 10:03 WAT)
 2026-12-16 tiktok,facebook(manual) videos/ugc/Bounti-UGC3-Everyday-Activities.mp4 videos/ugc/Bounti-UGC6-Storytime.mp4 videos/ugc/Bounti-UGC7-Problem-Solution.mp4 videos/ugc/Bounti-UGC10-First-Impression.mp4 videos/ugc/Bounti-UGC11-One-Day-Challenge.mp4 videos/ugc/Bounti-UGC12-Green-Screen-Commentary.mp4 (for Mac to post by hand)
+2026-12-16 x videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 (sched 12:13 WAT)
+2026-12-16 x videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 12:55 WAT)
+2026-12-16 x videos/ads/Bounti-Hotspot-Skit-1080p.mp4 (sched 13:37 WAT)
+2026-12-16 x videos/launch/Bounti-Launch-P1-Real-People-9x16.mp4 (sched 14:19 WAT)
