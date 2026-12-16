@@ -84,3 +84,7 @@
 2026-12-16 x videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 12:55 WAT)
 2026-12-16 x videos/ads/Bounti-Hotspot-Skit-1080p.mp4 (sched 13:37 WAT)
 2026-12-16 x videos/launch/Bounti-Launch-P1-Real-People-9x16.mp4 (sched 14:19 WAT)
+2026-12-16 x videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 15:01 WAT)
+2026-12-16 x videos/launch/Bounti-Launch-P2-Pay-For-Results-9x16.mp4 (sched 15:43 WAT)
+2026-12-16 x videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 (sched 16:25 WAT)
+2026-12-16 x videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4 (sched 17:07 WAT)
