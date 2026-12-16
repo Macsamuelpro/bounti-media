@@ -88,3 +88,6 @@
 2026-12-16 x videos/launch/Bounti-Launch-P2-Pay-For-Results-9x16.mp4 (sched 15:43 WAT)
 2026-12-16 x videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 (sched 16:25 WAT)
 2026-12-16 x videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4 (sched 17:07 WAT)
+2026-12-16 x videos/launch/Bounti-Launch-U1-The-Wall-9x16.mp4 (sched 18:11 WAT)
+2026-12-16 x videos/shorts/Bounti-Short-5-partners-Editorial.mp4 (sched 18:53 WAT)
+2026-12-16 x videos/shorts/Bounti-Short-3-viral-Editorial.mp4 (sched 19:35 WAT)
