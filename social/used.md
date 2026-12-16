@@ -91,3 +91,7 @@
 2026-12-16 x videos/launch/Bounti-Launch-U1-The-Wall-9x16.mp4 (sched 18:11 WAT)
 2026-12-16 x videos/shorts/Bounti-Short-5-partners-Editorial.mp4 (sched 18:53 WAT)
 2026-12-16 x videos/shorts/Bounti-Short-3-viral-Editorial.mp4 (sched 19:35 WAT)
+2026-12-16 x videos/shorts/Bounti-Short-1-budget-Bold.mp4 (sched 20:17 WAT)
+2026-12-16 x videos/shorts/Bounti-Short-4-web-apps-Bold.mp4 (sched 20:59 WAT)
+2026-12-16 x videos/shorts/Bounti-Short-2-opening-Cutout.mp4 (sched 21:41 WAT)
+2026-12-18 youtube videos/shorts/Bounti-Short-1-budget-Cutout.mp4 (sched 10:03 WAT)
