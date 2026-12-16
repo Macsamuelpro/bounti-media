@@ -100,3 +100,4 @@
 2026-12-16 x videos/ugc/Bounti-UGC2-The-Curiosity-Gap.mp4 (sched 23:47 WAT)
 2026-12-16 youtube videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 (sched 10:03 WAT 19 Dec)
 2026-12-16 youtube videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 10:03 WAT 20 Dec)
+2026-12-21 youtube videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 10:03 WAT)
