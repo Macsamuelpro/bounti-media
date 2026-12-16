@@ -95,3 +95,7 @@
 2026-12-16 x videos/shorts/Bounti-Short-4-web-apps-Bold.mp4 (sched 20:59 WAT)
 2026-12-16 x videos/shorts/Bounti-Short-2-opening-Cutout.mp4 (sched 21:41 WAT)
 2026-12-18 youtube videos/shorts/Bounti-Short-1-budget-Cutout.mp4 (sched 10:03 WAT)
+2026-12-16 x videos/ugc/Bounti-UGC4-Let-Me-Show-You.mp4 (sched 22:23 WAT)
+2026-12-16 x videos/ugc/Bounti-UGC1-You-Dont-Need-Followers.mp4 (sched 23:05 WAT)
+2026-12-16 x videos/ugc/Bounti-UGC2-The-Curiosity-Gap.mp4 (sched 23:47 WAT)
+2026-12-16 youtube videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 (sched 10:03 WAT 19 Dec)
