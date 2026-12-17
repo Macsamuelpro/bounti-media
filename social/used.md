@@ -116,3 +116,6 @@
 2026-12-17 x videos/ugc/Bounti-UGC13-Friend-to-Friend.mp4 (sched 13:15 WAT)
 2026-12-17 instagram videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 14:35 WAT)
 2026-12-17 x videos/ugc/Bounti-UGC12-Green-Screen-Commentary.mp4 (sched 15:15 WAT)
+2026-12-17 youtube videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 2026-12-23 10:03 WAT)
+2026-12-17 instagram videos/ads/Bounti-Partners-Ad-v2-1080p.mp4 (sched 16:31 WAT)
+2026-12-17 x videos/ig-reels/bounti-007-reel.mp4 (sched 16:57 WAT)
