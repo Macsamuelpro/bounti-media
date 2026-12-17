@@ -107,3 +107,8 @@
 2026-12-17 instagram videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 08:41 WAT)
 2026-12-17 instagram videos/launch/bounti-founder-partners.mp4 (sched 09:43 WAT)
 2026-12-17 tiktok,facebook(manual) videos/ugc/Bounti-UGC13-Friend-to-Friend.mp4 videos/ugc/Bounti-UGC5-How-It-Works-Tutorial.mp4 videos/ugc/Bounti-UGC1-You-Dont-Need-Followers.mp4 videos/ugc/Bounti-UGC2-The-Curiosity-Gap.mp4 videos/ugc/Bounti-UGC4-Let-Me-Show-You.mp4 videos/shorts/Bounti-Short-3-viral-Editorial.mp4 (for Mac to post by hand, 07:47 run)
+2026-12-17 x videos/ugc/Bounti-UGC5-How-It-Works-Tutorial.mp4 (sched 10:13 WAT)
+2026-12-17 x videos/ugc/Bounti-UGC7-Problem-Solution.mp4 (sched 10:55 WAT)
+2026-12-17 x videos/ugc/Bounti-UGC10-First-Impression.mp4 (sched 11:37 WAT)
+2026-12-17 x videos/ugc/Bounti-UGC11-One-Day-Challenge.mp4 (sched 12:19 WAT)
+2026-12-22 youtube videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 10:03 WAT)
