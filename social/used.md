@@ -127,3 +127,6 @@
 2026-12-24 youtube videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 (sched 10:03 WAT 24 Dec)
 2026-12-17 instagram videos/ads/Bounti-Hotspot-Skit-1080p.mp4 (sched 20:31 WAT)
 2026-12-17 x videos/ig-reels/bounti-010-reel.mp4 (sched 21:23 WAT)
+2026-12-17 x videos/ig-reels/bounti-011-reel.mp4 (sched 22:01 WAT)
+2026-12-17 instagram videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 22:21 WAT)
+2026-12-17 x videos/ig-reels/bounti-012-reel.mp4 (sched 22:43 WAT)
