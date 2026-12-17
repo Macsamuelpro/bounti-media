@@ -119,3 +119,5 @@
 2026-12-17 youtube videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 2026-12-23 10:03 WAT)
 2026-12-17 instagram videos/ads/Bounti-Partners-Ad-v2-1080p.mp4 (sched 16:31 WAT)
 2026-12-17 x videos/ig-reels/bounti-007-reel.mp4 (sched 16:57 WAT)
+2026-12-17 x videos/ig-reels/bounti-008-reel.mp4 (sched 17:41 WAT)
+2026-12-17 instagram videos/launch/Bounti-Launch-P2-Pay-For-Results-9x16.mp4 (sched 17:21 WAT)
