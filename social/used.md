@@ -112,3 +112,7 @@
 2026-12-17 x videos/ugc/Bounti-UGC10-First-Impression.mp4 (sched 11:37 WAT)
 2026-12-17 x videos/ugc/Bounti-UGC11-One-Day-Challenge.mp4 (sched 12:19 WAT)
 2026-12-22 youtube videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 10:03 WAT)
+2026-12-17 instagram videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 (sched 12:35 WAT)
+2026-12-17 x videos/ugc/Bounti-UGC13-Friend-to-Friend.mp4 (sched 13:15 WAT)
+2026-12-17 instagram videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 14:35 WAT)
+2026-12-17 x videos/ugc/Bounti-UGC12-Green-Screen-Commentary.mp4 (sched 15:15 WAT)
