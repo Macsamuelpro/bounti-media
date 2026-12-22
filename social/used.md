@@ -130,3 +130,8 @@
 2026-12-17 x videos/ig-reels/bounti-011-reel.mp4 (sched 22:01 WAT)
 2026-12-17 instagram videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 22:21 WAT)
 2026-12-17 x videos/ig-reels/bounti-012-reel.mp4 (sched 22:43 WAT)
+2026-12-22 x videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 20:07 WAT)
+2026-12-22 x videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 20:49 WAT)
+2026-12-22 x videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 21:31 WAT)
+2026-12-22 x videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 22:13 WAT)
+2026-12-22 youtube videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 2026-12-25 10:03 WAT)
