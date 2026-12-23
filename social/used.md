@@ -158,3 +158,6 @@
 2026-12-23 instagram videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 (sched 18:31 WAT)
 2026-12-29 youtube videos/launch/Bounti-Launch-P1-Real-People-9x16.mp4 (sched 10:03 WAT 29 Dec)
 2026-12-23 youtube videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 (sched 10:03 WAT 30 Dec)
+2026-12-23 x videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 22:23 WAT)
+2026-12-23 instagram videos/launch/bounti-founder-partners.mp4 (sched 23:11 WAT)
+2026-12-31 youtube videos/launch/bounti-founder-hunters.mp4 (sched 10:03 WAT 31 Dec)
