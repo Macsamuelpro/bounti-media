@@ -151,3 +151,6 @@
 2026-12-23 x videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 (sched 15:23 WAT)
 2026-12-23 instagram videos/launch/bounti-founder-hunters.mp4 (sched 16:31 WAT)
 2026-12-27 youtube videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 10:03 WAT 27 Dec)
+2026-12-23 x videos/launch/Bounti-Launch-P2-Pay-For-Results-9x16.mp4 (sched 17:11 WAT)
+2026-12-23 instagram videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 17:31 WAT)
+2026-12-28 youtube videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 10:03 WAT 28 Dec)
