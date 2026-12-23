@@ -142,3 +142,5 @@
 2026-12-23 x videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 09:25 WAT)
 2026-12-23 instagram videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 (sched 09:29 WAT)
 2026-12-23 x videos/launch/Bounti-Launch-P1-Real-People-9x16.mp4 (sched 10:07 WAT)
+2026-12-23 x videos/launch/bounti-founder-hunters.mp4 (sched 11:23 WAT)
+2026-12-23 instagram videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 11:31 WAT)
