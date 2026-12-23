@@ -154,3 +154,6 @@
 2026-12-23 x videos/launch/Bounti-Launch-P2-Pay-For-Results-9x16.mp4 (sched 17:11 WAT)
 2026-12-23 instagram videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 17:31 WAT)
 2026-12-28 youtube videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 10:03 WAT 28 Dec)
+2026-12-23 x videos/shorts/Bounti-Short-5-partners-Editorial.mp4 (sched 18:23 WAT)
+2026-12-23 instagram videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 (sched 18:31 WAT)
+2026-12-29 youtube videos/launch/Bounti-Launch-P1-Real-People-9x16.mp4 (sched 10:03 WAT 29 Dec)
