@@ -148,3 +148,6 @@
 2026-12-23 instagram videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 14:21 WAT)
 2026-12-23 x videos/ads/Bounti-Hotspot-Skit-1080p.mp4 (sched 14:39 WAT)
 2026-12-26 youtube videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 10:03 WAT 26 Dec)
+2026-12-23 x videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 (sched 15:23 WAT)
+2026-12-23 instagram videos/launch/bounti-founder-hunters.mp4 (sched 16:31 WAT)
+2026-12-27 youtube videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 10:03 WAT 27 Dec)
