@@ -161,3 +161,4 @@
 2026-12-23 x videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 22:23 WAT)
 2026-12-23 instagram videos/launch/bounti-founder-partners.mp4 (sched 23:11 WAT)
 2026-12-31 youtube videos/launch/bounti-founder-hunters.mp4 (sched 10:03 WAT 31 Dec)
+2026-12-24 tiktok,facebook(manual) videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4 videos/shorts/Bounti-Short-2-opening-Cutout.mp4 videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 videos/shorts/Bounti-Short-4-web-apps-Bold.mp4 videos/launch/Bounti-Launch-U1-The-Wall-9x16.mp4 videos/shorts/Bounti-Short-1-budget-Bold.mp4 (for Mac to post by hand, 07:47 run; no Buffer slots free, queue holds 17)
