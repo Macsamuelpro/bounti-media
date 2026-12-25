@@ -178,3 +178,4 @@
 2026-12-25 x videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 20:45 WAT, Buffer 6b2ebb2f73b72b98a4c9edc2; partner; queue 10/10; no IG or YouTube added, queue full; social/research/2026-12-25.md missing, used Bounti voice without it)
 2026-12-25 youtube videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 2027-01-03 10:03 WAT, Buffer 6b2ed74f2b0a871074f7969a; partner short; queue 10/10)
 2026-12-25 instagram videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 23:11 WAT, Buffer 6b2ed750b240e18b87a801d3; hunter reel; queue 10/10)
+2026-12-25 x videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 2026-12-26 07:01 WAT, Buffer 6b2ef36b20526577bb88361c; queue 10/10; 23:47 run; no IG or YouTube added, queue full; social/research/2026-12-25.md missing, used Bounti voice without it)
