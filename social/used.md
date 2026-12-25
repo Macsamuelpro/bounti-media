@@ -175,3 +175,4 @@
 2026-12-25 x videos/shorts/Bounti-Short-2-opening-Cutout.mp4 (sched 17:43 WAT, Buffer 6b2e82e09150bd720a47d866, hunter caption; queue 10/10; no IG or YouTube added this run, no free slot; today's research file social/research/2026-12-25.md is missing)
 2026-12-25 x videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 18:47 WAT, Buffer 6b2e9f1a20526577bb6ac3b4; partner; queue 10/10)
 2026-12-25 instagram videos/ads/Bounti-Hotspot-Skit-1080p.mp4 (sched 20:33 WAT, Buffer 6b2e9f1b73b72b98a4bfcda1; hunter reel; queue 10/10)
+2026-12-25 x videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 20:45 WAT, Buffer 6b2ebb2f73b72b98a4c9edc2; partner; queue 10/10; no IG or YouTube added, queue full; social/research/2026-12-25.md missing, used Bounti voice without it)
