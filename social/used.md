@@ -176,3 +176,5 @@
 2026-12-25 x videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 18:47 WAT, Buffer 6b2e9f1a20526577bb6ac3b4; partner; queue 10/10)
 2026-12-25 instagram videos/ads/Bounti-Hotspot-Skit-1080p.mp4 (sched 20:33 WAT, Buffer 6b2e9f1b73b72b98a4bfcda1; hunter reel; queue 10/10)
 2026-12-25 x videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 20:45 WAT, Buffer 6b2ebb2f73b72b98a4c9edc2; partner; queue 10/10; no IG or YouTube added, queue full; social/research/2026-12-25.md missing, used Bounti voice without it)
+2026-12-25 youtube videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 2027-01-03 10:03 WAT, Buffer 6b2ed74f2b0a871074f7969a; partner short; queue 10/10)
+2026-12-25 instagram videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 23:11 WAT, Buffer 6b2ed750b240e18b87a801d3; hunter reel; queue 10/10)
