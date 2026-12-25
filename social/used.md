@@ -167,3 +167,4 @@
 2026-12-24 x videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 (sched 2026-12-25 07:01 WAT, Buffer 6b2da1e9a2e993389511e37a; no other slots free, queue 10/10; no YouTube added, Lagos day 25 Dec already has one)
 2026-12-25 x videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4 (sched 08:13 WAT, Buffer 6b2e126d20526577bb3c116d; queue 10/10; no YouTube added, Lagos day 25 Dec already has one; no IG added, queue full)
 2026-12-25 tiktok,facebook(manual) videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (TikTok) videos/presign/Bounti-Presign-H-B-Big-Type.mp4 videos/presign/Bounti-Presign-P-B-Big-Type.mp4 videos/launch/bounti-founder-partners.mp4 (Facebook) (for Mac to post by hand, 07:47 run)
+2026-12-25 x videos/ugc/Bounti-UGC1-You-Dont-Need-Followers.mp4 (sched 10:21 WAT, Buffer 6b2e2e996a8dfd2bf7b2f2b4; queue 9 YouTube + 1 X = 10/10; no IG added, no slot)
