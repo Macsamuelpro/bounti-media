@@ -170,3 +170,5 @@
 2026-12-25 x videos/ugc/Bounti-UGC1-You-Dont-Need-Followers.mp4 (sched 10:21 WAT, Buffer 6b2e2e996a8dfd2bf7b2f2b4; queue 9 YouTube + 1 X = 10/10; no IG added, no slot)
 2026-12-25 x videos/launch/Bounti-Launch-U1-The-Wall-9x16.mp4 (sched 12:31 WAT, Buffer 6b2e4ac39150bd720a3498de; hunter; queue 10/10)
 2026-12-25 instagram videos/ads/Bounti-Partners-Ad-v2-1080p.mp4 (sched 13:33 WAT, Buffer 6b2e4ac3b153ef714d1f9f7d; partner reel; queue 10/10)
+2026-12-25 x videos/shorts/Bounti-Short-1-budget-Cutout.mp4 (sched 14:43 WAT, Buffer 6b2e66d720526577bb57b7ef; partner; queue 10/10)
+2026-12-25 instagram videos/launch/Bounti-Launch-U1-The-Wall-9x16.mp4 (sched 16:17 WAT, Buffer 6b2e66d720526577bb57b7f0; hunter reel; queue 10/10)
