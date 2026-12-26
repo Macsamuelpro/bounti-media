@@ -187,3 +187,4 @@
 2026-12-26 x videos/launch/bounti-founder-hunters.mp4 (sched 15:07 WAT, Buffer 6b2fb85f20526577bbc91033; hunter; queue 10/10)
 2026-12-26 youtube videos/launch/bounti-founder-partners.mp4 (sched 2027-01-04 10:03 WAT, Buffer 6b2fb860b240e18b87f01e73; partner short; first Shorts day with none, queue 10/10)
 2026-12-26 x videos/launch/bounti-founder-partners.mp4 (sched 17:17 WAT, Buffer 6b2fd45820526577bbd3add2; partner; queue 10/10; no IG (channel auth lost), no YouTube (26 Dec and 27 Dec-4 Jan already have Shorts); social/research/2026-12-26.md missing)
+2026-12-26 x videos/shorts/Bounti-Short-3-viral-Editorial.mp4 (sched 18:31 WAT, Buffer 6b2ff0766a8dfd2bf74cd427; hunter caption; queue 10/10; no IG (channel auth lost earlier today), no YouTube (26 Dec and 27 Dec to 4 Jan already have Shorts); social/research/2026-12-26.md missing, used Bounti voice without it)
