@@ -179,3 +179,5 @@
 2026-12-25 youtube videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 2027-01-03 10:03 WAT, Buffer 6b2ed74f2b0a871074f7969a; partner short; queue 10/10)
 2026-12-25 instagram videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 23:11 WAT, Buffer 6b2ed750b240e18b87a801d3; hunter reel; queue 10/10)
 2026-12-25 x videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 2026-12-26 07:01 WAT, Buffer 6b2ef36b20526577bb88361c; queue 10/10; 23:47 run; no IG or YouTube added, queue full; social/research/2026-12-25.md missing, used Bounti voice without it)
+2026-12-26 x videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 08:31 WAT, Buffer 6b2f63e19150bd720a912ef1; hunter; queue 10/10; no IG added, IG channel reports Buffer lost authorization; no YouTube added, 26 Dec already has one)
+2026-12-26 tiktok,facebook(manual) videos/ads/Bounti-Hotspot-Skit-1080p.mp4 videos/ads/Bounti-Crowd-Ad-1080p.mp4 videos/shorts/Bounti-Short-5-partners-Editorial.mp4 (TikTok) videos/launch/bounti-founder-hunters.mp4 videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 videos/shorts/Bounti-Short-3-viral-Editorial.mp4 (Facebook) (for Mac to post by hand, 07:47 run)
