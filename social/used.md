@@ -196,3 +196,6 @@
 2026-12-27 x videos/launch/Bounti-Launch-P1-Real-People-9x16.mp4 (sched 11:37 WAT, Buffer 6b30d18f08ffecf39ed8a6b6; partner; queue 10/10; no IG (queue full); no YouTube (queue full; 27 Dec already has a Short, next free Lagos day 5 Jan); social/research/2026-12-27.md missing, used Bounti voice without it)
 2026-12-27 x videos/launch/Bounti-Launch-P2-Pay-For-Results-9x16.mp4 (sched 12:17 WAT, Buffer 6b30edaa7ef1858d850ca410; partner; queue 10 target, 2 slots filled; 11:47 run; no IG (Buffer channel authorization lost), no YouTube (27 Dec already has a Short, next free Lagos day 5 Jan); social/research/2026-12-27.md missing, used Bounti voice without it)
 2026-12-27 x videos/launch/Bounti-Launch-H1-No-Catch-9x16.mp4 (sched 14:41 WAT, Buffer 6b30edaa7ef1858d850ca412; hunter; queue 10 target, 2 slots filled; 11:47 run)
+2026-12-29 x videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 20:11 WAT, Buffer 6b340142929979eff7636637; partner; 19:47 run; social/research/2026-12-29.md missing, used Bounti voice without it)
+2026-12-29 x videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 21:33 WAT, Buffer 6b34014383506ddadddf569b; hunter; 19:47 run)
+2026-12-29 instagram videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 22:17 WAT, Buffer 6b340143929979eff76366af; hunter reel; 19:47 run)
