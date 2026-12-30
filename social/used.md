@@ -200,3 +200,6 @@
 2026-12-29 x videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 21:33 WAT, Buffer 6b34014383506ddadddf569b; hunter; 19:47 run)
 2026-12-29 instagram videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 22:17 WAT, Buffer 6b340143929979eff76366af; hunter reel; 19:47 run)
 2026-12-30 x videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 13:13 WAT, Buffer 6b34e24183506ddadd385bc3, partner; queue 10/10; 11:47 run; no IG (queue full), no YouTube (Lagos days 30 Dec to 4 Jan already booked, next free day 5 Jan); social/research/2026-12-30.md missing, used Bounti voice without it)
+2026-12-30 x videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 (sched 16:33 WAT, Buffer 6b351a81bb0f54f22d5772c7; 15:47 run; hunter; social/research/2026-12-30.md missing, used Bounti voice without it)
+2026-12-30 instagram videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 17:41 WAT, Buffer 6b351a820ddb17bb3ee823f9; 15:47 run; partner reel)
+2026-12-30 x videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 17:53 WAT, Buffer 6b351aa4066df54c828ba175; 15:47 run; hunter)
