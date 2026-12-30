@@ -208,3 +208,8 @@
 2026-12-30 x videos/ads/Bounti-Partners-Ad-v2-1080p.mp4 (sched 23:35 WAT, Buffer 6b356f202d966fc1e3d1ffa5; partner; 21:47 run)
 2026-12-30 instagram videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 22:31 WAT, Buffer 6b356f136fcef7f14c2c23be; hunter reel; 21:47 run)
 2026-12-30 instagram videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 23:21 WAT, Buffer 6b356f14066df54c82b50c1c; partner reel; 21:47 run; YouTube Short for 5 Jan not scheduled: Buffer Free plan refuses automatic YouTube publishing, needs Notify Me or upgrade)
+2026-12-31 x videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 07:23 WAT, Buffer 6b358b22bb0f54f22d8d6446; hunter; 23:47 run)
+2026-12-31 x videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 (sched 08:23 WAT, Buffer 6b358b23066df54c82c14efc; partner; 23:47 run)
+2026-12-31 x videos/ads/Bounti-Hotspot-Skit-1080p.mp4 (sched 09:23 WAT, Buffer 6b358b231ce30ac4b728b5cc; hunter; 23:47 run)
+2026-12-31 instagram videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 (sched 07:41 WAT, Buffer 6b358b230ddb17bb3e1d6ef5; hunter reel; 23:47 run)
+2026-12-31 instagram videos/launch/bounti-founder-partners.mp4 (sched 10:41 WAT, Buffer 6b358b241ce30ac4b728b5ce; partner reel; 23:47 run; no YouTube added, Lagos 31 Dec already has its 10:03 Short)
