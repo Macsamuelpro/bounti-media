@@ -203,3 +203,8 @@
 2026-12-30 x videos/presign/Bounti-Presign-H-D-Phone-Alerts.mp4 (sched 16:33 WAT, Buffer 6b351a81bb0f54f22d5772c7; 15:47 run; hunter; social/research/2026-12-30.md missing, used Bounti voice without it)
 2026-12-30 instagram videos/presign/Bounti-Presign-P-B-Big-Type.mp4 (sched 17:41 WAT, Buffer 6b351a820ddb17bb3ee823f9; 15:47 run; partner reel)
 2026-12-30 x videos/presign/Bounti-Presign-H-B-Big-Type.mp4 (sched 17:53 WAT, Buffer 6b351aa4066df54c828ba175; 15:47 run; hunter)
+2026-12-30 x videos/launch/bounti-founder-partners.mp4 (sched 22:07 WAT, Buffer 6b356f121ce30ac4b71c3565; partner; queue 10/10 after this run; 21:47 run; social/research/2026-12-30.md missing, used Bounti voice without it)
+2026-12-30 x videos/launch/bounti-founder-hunters.mp4 (sched 22:55 WAT, Buffer 6b356f13897ea29066b57130; hunter; 21:47 run)
+2026-12-30 x videos/ads/Bounti-Partners-Ad-v2-1080p.mp4 (sched 23:35 WAT, Buffer 6b356f202d966fc1e3d1ffa5; partner; 21:47 run)
+2026-12-30 instagram videos/presign/Bounti-Presign-H-C-Paper-Notes.mp4 (sched 22:31 WAT, Buffer 6b356f136fcef7f14c2c23be; hunter reel; 21:47 run)
+2026-12-30 instagram videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 (sched 23:21 WAT, Buffer 6b356f14066df54c82b50c1c; partner reel; 21:47 run; YouTube Short for 5 Jan not scheduled: Buffer Free plan refuses automatic YouTube publishing, needs Notify Me or upgrade)
