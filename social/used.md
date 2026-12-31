@@ -218,3 +218,8 @@
 2026-12-31 tiktok,facebook(manual) videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 videos/ugc/Bounti-UGC10-First-Impression.mp4 videos/ugc/Bounti-UGC11-One-Day-Challenge.mp4 (TikTok) videos/ugc/Bounti-UGC7-Problem-Solution.mp4 videos/ugc/Bounti-UGC12-Green-Screen-Commentary.mp4 videos/ugc/Bounti-UGC3-Everyday-Activities.mp4 (Facebook) (for Mac to post by hand, 07:47 run)
 2026-12-31 x videos/ugc/Bounti-UGC2-The-Curiosity-Gap.mp4 (sched 12:17 WAT, Buffer 6b36179abb0f54f22dc343ce; hunter; 09:50 run; social/research/2026-12-31.md missing, used Bounti voice without it)
 2026-12-31 instagram videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4 (sched 12:33 WAT, Buffer 6b36179b6fcef7f14c6f73c4; partner reel; 09:50 run)
+2026-12-31 x videos/shorts/Bounti-Short-5-partners-Editorial.mp4 (sched 13:23 WAT, Buffer 6b3633d6bb0f54f22dcf6993; partner)
+2026-12-31 x videos/ugc/Bounti-UGC5-How-It-Works-Tutorial.mp4 (sched 15:17 WAT, Buffer 6b3633d61ce30ac4b76afc1a; hunter; 11:47 run)
+2026-12-31 instagram videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 14:35 WAT, Buffer 6b3633d7897ea2906603685f; hunter reel; 11:47 run)
+2026-12-31 instagram videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 (sched 15:47 WAT, Buffer 6b3633e5897ea29066036faa; partner reel; 11:47 run)
+2026-12-31 youtube NOT SCHEDULED: videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 refused by Buffer ("automatic publishing to YouTube not available on the Free plan"); not counted as used
