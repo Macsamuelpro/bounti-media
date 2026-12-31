@@ -216,3 +216,5 @@
 2026-12-31 x videos/ugc/Bounti-UGC7-Problem-Solution.mp4 (sched 10:23 WAT, Buffer 6b35fb876fcef7f14c63d87b; partner; 07:47 run; social/research/2026-12-31.md missing, used Bounti voice without it)
 2026-12-31 instagram videos/launch/bounti-founder-hunters.mp4 (sched 11:31 WAT, Buffer 6b35fb870ddb17bb3e470ab5; hunter reel; 07:47 run; no YouTube added, Lagos 31 Dec already has its 10:03 Short and 1-4 Jan are booked, next free day 5 Jan)
 2026-12-31 tiktok,facebook(manual) videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 videos/ugc/Bounti-UGC10-First-Impression.mp4 videos/ugc/Bounti-UGC11-One-Day-Challenge.mp4 (TikTok) videos/ugc/Bounti-UGC7-Problem-Solution.mp4 videos/ugc/Bounti-UGC12-Green-Screen-Commentary.mp4 videos/ugc/Bounti-UGC3-Everyday-Activities.mp4 (Facebook) (for Mac to post by hand, 07:47 run)
+2026-12-31 x videos/ugc/Bounti-UGC2-The-Curiosity-Gap.mp4 (sched 12:17 WAT, Buffer 6b36179abb0f54f22dc343ce; hunter; 09:50 run; social/research/2026-12-31.md missing, used Bounti voice without it)
+2026-12-31 instagram videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4 (sched 12:33 WAT, Buffer 6b36179b6fcef7f14c6f73c4; partner reel; 09:50 run)
