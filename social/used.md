@@ -223,3 +223,7 @@
 2026-12-31 instagram videos/ads/Bounti-Crowd-Ad-1080p.mp4 (sched 14:35 WAT, Buffer 6b3633d7897ea2906603685f; hunter reel; 11:47 run)
 2026-12-31 instagram videos/ads/Bounti-Partners-Samsung-Style-v2-1080p.mp4 (sched 15:47 WAT, Buffer 6b3633e5897ea29066036faa; partner reel; 11:47 run)
 2026-12-31 youtube NOT SCHEDULED: videos/presign/Bounti-Presign-P-A-Phone-Setup.mp4 refused by Buffer ("automatic publishing to YouTube not available on the Free plan"); not counted as used
+2026-12-31 x videos/launch/Bounti-Launch-U2-Easy-Setup-9x16.mp4 (sched 14:21 WAT, Buffer 6b364fe50ddb17bb3e6bae12; partner; 13:50 run; queue 10/10)
+2026-12-31 instagram videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 (sched 16:31 WAT, Buffer 6b364fe5897ea29066100f7e; hunter reel; 13:50 run)
+2026-12-31 x videos/launch/Bounti-Launch-H2-Your-Phone-9x16.mp4 (sched 16:23 WAT, Buffer 6b364fee2d966fc1e32f2534; hunter; 13:50 run)
+2026-12-31 youtube NOT SCHEDULED: videos/presign/Bounti-Presign-H-B-Big-Type.mp4 for 5 Jan 10:03 WAT refused by Buffer ("Automatic publishing to YouTube is not available on the Free plan"); not counted as used
